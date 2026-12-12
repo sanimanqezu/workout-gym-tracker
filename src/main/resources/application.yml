@@ -25,12 +25,12 @@ server:
   port: 8080
 
 jwt:
-  secret: 3c6e0b8a9c15224a8228b9a98ca1531d3c6e0b8a9c15224a8228b9a98ca1531d
+  secret: ${JWT_SECRET}
   expiration: 86400000  # 24 hours in milliseconds
 
 logging:
   level:
-    com.sanele.workouttracker: DEBUG
+    com.sanele.workouttracker: INFO
     org.springframework.security: INFO
 
 management:

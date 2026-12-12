@@ -62,7 +62,7 @@ The API will be available at `http://localhost:8080`.
 
 ### Run with Docker Compose
 
-The repo's `docker-compose.yml` builds the app image and attaches it to the external `portfolio-net` network so it can reach the shared database:
+The repo's `docker-compose.yml` builds the app image and attaches it to the external `sanele-git-project-net` network so it can reach the shared database:
 
 ```bash
 docker compose up --build
